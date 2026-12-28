@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    url: ${JBIT_DB_URL:jdbc:postgresql://localhost:5432/jbit}
+    username: ${JBIT_DB_USER:postgres}
+    password: ${JBIT_DB_PASSWORD:postgres}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    properties:
+      hibernate.jdbc.time_zone: UTC
+  flyway:
+    enabled: true
+jbit:
+  collection:
+    enabled: true
+    delay-ms: 300000
+  coingecko:
+    base-url: https://api.coingecko.com/api/v3
